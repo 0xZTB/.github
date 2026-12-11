@@ -2,7 +2,7 @@
 
 ## Our Pledge
 
-We pledge to make participation in **ZeroTrustWork** an open, respectful, and harassment-free experience for everyone regardless of background or experience level.
+We pledge to make participation in **0xZTB (Zero-Trust Brigade)** an open, respectful, and harassment-free experience for everyone regardless of background or experience level.
 
 我们致力于为所有参与者营造开放、尊重、技术导向且无骚扰的协作社区。
 
@@ -14,4 +14,4 @@ We pledge to make participation in **ZeroTrustWork** an open, respectful, and ha
 
 ## Reporting
 
-Please report unacceptable behavior to organization maintainers via GitHub Issues or Private Discussions in [ZeroTrustWork/community](https://github.com/ZeroTrustWork/community/discussions).
+Please report unacceptable behavior to organization maintainers via GitHub Issues or Discussions in [0xZTB/community](https://github.com/0xZTB/community/discussions).

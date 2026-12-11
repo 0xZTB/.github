@@ -1,15 +1,15 @@
-# Contributing to ZeroTrustWork / 参与 ZeroTrustWork 贡献
+# Contributing to 0xZTB / 参与 0xZTB 贡献
 
-感谢你关注 **ZeroTrustWork**！所有组织级招募、技术讨论与开放任务均统一在 [ZeroTrustWork/community](https://github.com/ZeroTrustWork/community) 维护。
+感谢你关注 **0xZTB（Zero-Trust Brigade · 炸天帮）**！所有组织级招募、技术讨论与开放任务均统一在 [0xZTB/community](https://github.com/0xZTB/community) 维护。
 
-Thank you for your interest in contributing to **ZeroTrustWork**! All contributor onboarding, RFC proposals, and starter tasks are coordinated via [ZeroTrustWork/community](https://github.com/ZeroTrustWork/community).
+Thank you for your interest in contributing to **0xZTB (Zero-Trust Brigade)**! All contributor onboarding, RFC proposals, and starter tasks are coordinated via [0xZTB/community](https://github.com/0xZTB/community).
 
 ## Quick Links / 快速入口
 
-- **申请加入组织 / Join Form**: [Open Join Application](https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml)
-- **新手任务 / Good First Issues**: [Browse Good First Issues](https://github.com/ZeroTrustWork/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-- **技术提案 / RFC & Ideas**: [Submit an Idea Proposal](https://github.com/ZeroTrustWork/community/issues/new?template=idea-proposal.yml)
-- **社区讨论 / Discussions**: [Community Discussions](https://github.com/ZeroTrustWork/community/discussions)
+- **申请加入组织 / Join Form**: [Open Join Application](https://github.com/0xZTB/community/issues/new?template=join-organization.yml)
+- **新手任务 / Good First Issues**: [Browse Good First Issues](https://github.com/0xZTB/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+- **技术提案 / RFC & Ideas**: [Submit an Idea Proposal](https://github.com/0xZTB/community/issues/new?template=idea-proposal.yml)
+- **社区讨论 / Discussions**: [Community Discussions](https://github.com/0xZTB/community/discussions)
 
 ## Engineering Principles / 开发与安全底线
 

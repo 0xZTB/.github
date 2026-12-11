@@ -1,34 +1,36 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroTrustWork/.github/main/assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroTrustWork/.github/main/assets/hero-light.svg" />
-    <img alt="ZeroTrustWork — Never Trust, Always Verify" src="https://raw.githubusercontent.com/ZeroTrustWork/.github/main/assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xZTB/.github/main/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xZTB/.github/main/assets/hero-light.svg" />
+    <img alt="0xZTB — Zero-Trust Brigade" src="https://raw.githubusercontent.com/0xZTB/.github/main/assets/hero-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZeroTrustWork">🇨🇳 简体中文</a> &nbsp;|&nbsp; <b>🇺🇸 English</b>
+  <a href="https://github.com/0xZTB">🇨🇳 简体中文</a> &nbsp;|&nbsp; <b>🇺🇸 English</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml"><b>🚀 Apply to Join</b></a>
+  <a href="https://github.com/0xZTB/community/issues/new?template=join-organization.yml"><b>🚀 Apply to Join</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ZeroTrustWork/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b>🎯 Good First Issues</b></a>
+  <a href="https://github.com/0xZTB/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b>🎯 Good First Issues</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ZeroTrustWork/community/issues/new?template=idea-proposal.yml"><b>💡 Propose an Idea</b></a>
+  <a href="https://github.com/0xZTB/community/issues/new?template=idea-proposal.yml"><b>💡 Propose an Idea</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ZeroTrustWork/community/discussions"><b>💬 Discussions</b></a>
+  <a href="https://github.com/0xZTB/community/discussions"><b>💬 Discussions</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ZeroTrustWork/community/blob/main/ROADMAP.md"><b>🗺️ Roadmap</b></a>
+  <a href="https://github.com/0xZTB/community/blob/main/ROADMAP.md"><b>🗺️ Roadmap</b></a>
 </p>
 
 ---
 
-## 🧭 Our Mission
+## 🧭 Origin & Mission
 
-**ZeroTrustWork** is an open security & AI engineering collective exploring **autonomous LLM agents built on Zero-Trust verification principles**. Rather than trusting unverified single-turn model outputs, we design agent loops where every finding, tool call, and code claim is bound to **verifiable evidence, deterministic sandbox isolation, and auditable execution traces**.
+**`0xZTB`** stands for **`Zero-Trust Brigade`** — born from our founding hacker collective codename **ZTB** (*"Zha-Tian-Bang"*, lit. *"shatter the sky"*):
 
-> **Never Trust, Always Verify** — turning fragile LLM prototypes into accountable security systems.
+> **Shatter the ceiling, verify every byte.**
+
+We are an open security & AI engineering collective building **autonomous LLM agents grounded in Zero-Trust verification principles**. Rather than trusting unverified single-turn model outputs, we design agent loops where every finding, tool call, and code claim is bound to **verifiable evidence, deterministic sandbox isolation, and auditable execution traces**.
 
 ---
 
@@ -60,11 +62,11 @@
 
 | Repository / Track | Status | Scope | Get Involved |
 |---|---|---|---|
-| [**ZeroTrustWork/community**](https://github.com/ZeroTrustWork/community) | `Public` · **Recruiting** | Onboarding hub, contributor application form, roadmap, RFCs, and starter issues | [Join Form](https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml) · [Starter Tasks](https://github.com/ZeroTrustWork/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
-| [**ZeroTrustWork/.github**](https://github.com/ZeroTrustWork/.github) | `Public` · Active | Organization profile, visual assets, contribution standards, and security baseline | [Contributing Guide](https://github.com/ZeroTrustWork/.github/blob/main/CONTRIBUTING.md) |
-| **Autonomous Combat Kernel** | `Incubating` | Air-gapped container runtime, blackboard state machines, and boundary-enforced tool wrappers | [Track 1 Roadmap](https://github.com/ZeroTrustWork/community/blob/main/ROADMAP.md) |
-| **Evidence-Guarded Audit & Eval** | `Incubating` | Source-anchored claim checks, zero-hallucination benchmarks, and structured output repair | [Track 2 Roadmap](https://github.com/ZeroTrustWork/community/blob/main/ROADMAP.md) |
-| **Modular Security `SKILL.md` Spec** | `Open RFC` | Composable Web / Intranet / Pwn / Cloud security skill format and offline validators | [View Starter Issues](https://github.com/ZeroTrustWork/community/issues) |
+| [**0xZTB/community**](https://github.com/0xZTB/community) | `Public` · **Recruiting** | Onboarding hub, contributor application form, roadmap, RFCs, and starter issues | [Join Form](https://github.com/0xZTB/community/issues/new?template=join-organization.yml) · [Starter Tasks](https://github.com/0xZTB/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
+| [**0xZTB/.github**](https://github.com/0xZTB/.github) | `Public` · Active | Organization profile, visual assets, contribution standards, and security baseline | [Contributing Guide](https://github.com/0xZTB/.github/blob/main/CONTRIBUTING.md) |
+| **Autonomous Combat Kernel** | `Incubating` | Air-gapped container runtime, blackboard state machines, and boundary-enforced tool wrappers | [Track 1 Roadmap](https://github.com/0xZTB/community/blob/main/ROADMAP.md) |
+| **Evidence-Guarded Audit & Eval** | `Incubating` | Source-anchored claim checks, zero-hallucination benchmarks, and structured output repair | [Track 2 Roadmap](https://github.com/0xZTB/community/blob/main/ROADMAP.md) |
+| **Modular Security `SKILL.md` Spec** | `Open RFC` | Composable Web / Intranet / Pwn / Cloud security skill format and offline validators | [View Issue #1](https://github.com/0xZTB/community/issues/1) |
 
 ---
 
@@ -79,20 +81,20 @@ We welcome builders, security researchers, and systems engineers across four cor
 | **⚡ Full-Stack & Sandbox Infra** | Real-time SSE audit workbenches, SQLite WAL state engines, read-only OCI containers | `FastAPI`, `React` / `TypeScript`, Linux Containers |
 | **📐 Benchmarks & Quality Lead** | Grounded evaluation datasets, leak-free grading harnesses, architectural RFCs | Evaluation Engineering, Data Pipelines |
 
-### 🌟 Why Contributors Join ZeroTrustWork
+### 🌟 Why Contributors Join `0xZTB`
 
 - **Real Engineering Over Toy Demos**: Build battle-tested systems engineered for air-gapped sandboxes and competitive AI security challenges.
 - **Credit & Co-Authorship**: Every merged PR, specification RFC, and benchmark suite attributes contributors openly.
-- **Official `@ZeroTrustWork` Membership**: Land your first starter PR or join a technical RFC discussion to receive an organization invitation and badge on your GitHub profile.
-- **High-Signal, Low-Noise Collaboration**: Async-first via GitHub Issues, PRs, and Discussions — zero bureaucracy.
+- **Official `@0xZTB` Membership**: Land your first starter PR or join a technical RFC discussion to receive an organization invitation and badge on your GitHub profile.
+- **Zero-Bureaucracy Hacker Guild**: Async-first via GitHub Issues, PRs, and Discussions — judged purely by code, proofs, and curiosity.
 
 ---
 
 ## 🚀 Join in 3 Steps
 
-1. **Explore**: Read our [Roadmap](https://github.com/ZeroTrustWork/community/blob/main/ROADMAP.md) or browse [`good first issue`](https://github.com/ZeroTrustWork/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tasks.
-2. **Apply (1 min)**: Submit the [**🚀 Join ZeroTrustWork Issue Form**](https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml) with your areas of interest and links to your GitHub work.
-3. **Ship Your First Contribution**: Pick up an RFC, benchmark sample, or infra task via Pull Request or join [Discussions](https://github.com/ZeroTrustWork/community/discussions) to get invited to `@ZeroTrustWork`.
+1. **Explore**: Read our [Roadmap](https://github.com/0xZTB/community/blob/main/ROADMAP.md) or browse [`good first issue`](https://github.com/0xZTB/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tasks.
+2. **Apply (1 min)**: Submit the [**🚀 Join 0xZTB Issue Form**](https://github.com/0xZTB/community/issues/new?template=join-organization.yml) with your areas of interest and links to your GitHub work.
+3. **Ship Your First Contribution**: Pick up an RFC, benchmark sample, or infra task via Pull Request or join [Discussions](https://github.com/0xZTB/community/discussions) to get invited to `@0xZTB`.
 
 ---
 
@@ -105,5 +107,5 @@ We welcome builders, security researchers, and systems engineers across four cor
 ---
 
 <p align="center">
-  <sub>Built in the open by <b>ZeroTrustWork</b> · <a href="https://github.com/ZeroTrustWork/community">Visit the Community Hub →</a></sub>
+  <sub>Built in the open by <b>0xZTB · Zero-Trust Brigade</b> · <a href="https://github.com/0xZTB/community">Visit the Community Hub →</a></sub>
 </p>

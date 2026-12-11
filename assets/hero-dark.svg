@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="ZeroTrustWork: Never Trust, Always Verify">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="0xZTB — Zero-Trust Brigade: Never Trust, Always Verify">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090D16"/>
@@ -11,11 +11,11 @@
       <stop offset="100%" stop-color="#6366F1"/>
     </linearGradient>
     <radialGradient id="glow-a" cx="20%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow-b" cx="85%" cy="75%" r="50%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
@@ -31,9 +31,9 @@
   <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#accent-cyan)"/>
 
   <!-- Left Status Pill -->
-  <rect x="54" y="42" width="332" height="28" rx="14" fill="#0F293A" stroke="#0891B2" stroke-opacity="0.65" stroke-width="1"/>
+  <rect x="54" y="42" width="368" height="28" rx="14" fill="#0F293A" stroke="#0891B2" stroke-opacity="0.65" stroke-width="1"/>
   <circle cx="72" cy="56" r="4" fill="#10B981"/>
-  <text x="86" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#67E8F9" letter-spacing="1.1">ZEROTRUSTWORK  ·  AI x SECURITY</text>
+  <text x="86" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#67E8F9" letter-spacing="1.0">0xZTB  ·  ZERO-TRUST BRIGADE  ·  AI x SEC</text>
 
   <!-- Emblem + Brand Title -->
   <g transform="translate(54, 92)">
@@ -46,11 +46,11 @@
     <line x1="19" y1="43" x2="41" y2="43" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.85"/>
   </g>
 
-  <text x="132" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">ZeroTrustWork</text>
-  <text x="132" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#34D399" letter-spacing="0.4">Never Trust, Always Verify.</text>
+  <text x="132" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8"><tspan fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">0x</tspan>ZTB</text>
+  <text x="132" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" fill="#34D399" letter-spacing="0.4">Never Trust, Always Verify.  ·  Shatter the Ceiling.</text>
 
-  <text x="56" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#CBD5E1">Autonomous LLM Agents for Cyber Combat, Deterministic</text>
-  <text x="56" y="239" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#CBD5E1">Vulnerability Audit, and Verifiable AI Security Guardrails.</text>
+  <text x="56" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#CBD5E1">Zero-Trust Brigade: Autonomous LLM Agents for Cyber Combat,</text>
+  <text x="56" y="239" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#CBD5E1">Deterministic Vulnerability Audit &amp; Verifiable AI Guardrails.</text>
 
   <!-- Track Pills -->
   <g transform="translate(56, 268)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
@@ -70,7 +70,7 @@
     <circle cx="22" cy="20" r="4.5" fill="#EF4444" fill-opacity="0.8"/>
     <circle cx="38" cy="20" r="4.5" fill="#F59E0B" fill-opacity="0.8"/>
     <circle cx="54" cy="20" r="4.5" fill="#10B981" fill-opacity="0.8"/>
-    <text x="74" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">zero-trust-agent-loop.spec</text>
+    <text x="74" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">0xztb-agent-loop.spec</text>
     <line x1="0" y1="38" x2="402" y2="38" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Step 1 -->
@@ -101,6 +101,6 @@
     <!-- Bottom Open Recruitment Badge -->
     <rect x="24" y="228" width="354" height="24" rx="6" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.4"/>
     <circle cx="38" cy="240" r="3.5" fill="#34D399"/>
-    <text x="50" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="0.6">OPEN SOURCE COLLECTIVE · JOIN IN 3 STEPS</text>
+    <text x="50" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="0.5">ZERO-TRUST BRIGADE · JOIN 0xZTB IN 3 STEPS</text>
   </g>
 </svg>
